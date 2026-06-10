@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Zone da Sala</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <nav>
+            <a class="logo" href="#topo" aria-label="Game Zone da Sala">
+                <span>GZ</span> Game Zone
+            </a>
+
+            <div class="menu" aria-label="menu principal">
+                <a class="is-active" href="index.html">Inicio</a>
+                <a href="jogos.html">Jogos</a>
+                <a href="patrocinadores.html">Patrocinadores</a>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="ad-ticker" aria-label="propagandas dos jogos">
+        <div class="ad-track">
+            <span>Merry treacle</span>
+            <span>Cute beijinho</span>
+            <span>Bob Esponja</span>
+            <span>Branca de Neve</span>
+            <span>Sapinho e Frutinhas</span>
+            <span>Merry treacle</span>
+            <span>Cute beijinho</span>
+            <span>Bob Esponja</span>
+            <span>Branca de Neve</span>
+            <span>Sapinho e Frutinhas</span>
+        </div>
+    </aside>
+
+    <main>
+        <section class="hero" id="topo">
+            <div class="hero-copy">
+                <h1>Game Zone da Sala</h1>
+                <p class="hero-text">Uma vitrine de jogos com energia de campeonato, propaganda em movimento e acesso direto aos projetos criados pela turma.</p>
+
+                <div class="hero-actions">
+                    <a class="btn primary" href="jogos.html">Explorar jogos</a>
+                    <a class="btn ghost" href="patrocinadores.html">Ver patrocinadores</a>
+                </div>
+            </div>
+
+            <div class="hero-panel" aria-label="painel de destaque">
+                <div class="console-screen">
+                    <strong id="heroGame">Merry treacle</strong>
+                    <span id="heroGenre">Raciocinio</span>
+                </div>
+                <div class="console-controls">
+                    <button class="control-dot is-active" type="button" data-hero="0" aria-label="destacar Merry treacle"></button>
+                    <button class="control-dot" type="button" data-hero="1" aria-label="destacar Cute beijinho"></button>
+                    <button class="control-dot" type="button" data-hero="2" aria-label="destacar Bob Esponja"></button>
+                    <button class="control-dot" type="button" data-hero="3" aria-label="destacar Branca de Neve"></button>
+                    <button class="control-dot" type="button" data-hero="4" aria-label="destacar Sapinho e Frutinhas"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="resumo do site">
+            <article>
+                <strong>5</strong>
+                <span>Jogos no portal</span>
+            </article>
+            <article>
+                <strong>5</strong>
+                <span>Projetos da sala</span>
+            </article>
+        </section>
+
+        <section class="spotlight" id="destaque">
+            <div>
+                <p class="eyebrow">Jogo em destaque</p>
+                <h2 id="spotlightTitle">Merry treacle</h2>
+                <p id="spotlightText">Responda perguntas rapidas e avance no desafio.</p>
+            </div>
+
+            <a class="btn primary" id="spotlightLink" href="#">Jogar destaque</a>
+        </section>
+
+        <section class="quick-links two-links" aria-label="paginas do portal">
+            <a href="jogos.html">
+                <span>Jogos</span> Ver todos os desafios da vitrine
+            </a>
+            <a href="patrocinadores.html">
+                <span>Patrocinadores</span> Conhecer quem apoia o portal
+            </a>
+        </section>
+    </main>
+
+
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Abrindo jogo...</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

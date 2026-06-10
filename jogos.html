@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos - Game Zone da Sala</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <nav>
+            <a class="logo" href="index.html" aria-label="Game Zone da Sala">
+                <span>GZ</span> Game Zone
+            </a>
+
+            <div class="menu" aria-label="menu principal">
+                <a href="index.html">Inicio</a>
+                <a class="is-active" href="jogos.html">Jogos</a>
+                <a href="patrocinadores.html">Patrocinadores</a>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="ad-ticker" aria-label="propagandas dos jogos">
+        <div class="ad-track">
+            <span>Merry treacle</span>
+            <span>Cute beijinho</span>
+            <span>Bob Esponja</span>
+            <span>Branca de Neve</span>
+            <span>Sapinho e Frutinhas</span>
+            <span>Merry treacle</span>
+            <span>Cute beijinho</span>
+            <span>Bob Esponja</span>
+            <span>Branca de Neve</span>
+            <span>Sapinho e Frutinhas</span>
+        </div>
+    </aside>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">Arcade da turma</p>
+            <h1>Jogos</h1>
+            <p>Escolha um desafio, filtre por categoria e entre direto no jogo.</p>
+        </section>
+
+        <section class="game-section" id="jogos">
+            <div class="section-title">
+                <div>
+                    <p class="eyebrow">Vitrine completa</p>
+                    <h2>Escolha seu desafio</h2>
+                    <p>Cada card abre um jogo diferente. Use os filtros para navegar pela vitrine.</p>
+                </div>
+
+                <div class="filters" aria-label="filtros dos jogos">
+                    <button class="filter is-active" type="button" data-filter="todos">Todos</button>
+                    <button class="filter" type="button" data-filter="acao">Acao</button>
+                    <button class="filter" type="button" data-filter="raciocinio">Raciocinio</button>
+                    <button class="filter" type="button" data-filter="educativo">Educativo</button>
+                </div>
+            </div>
+
+            <div class="games-grid">
+                <article class="game-card is-featured" data-game="quiz" data-category="raciocinio" data-title="Merry treacle" data-description="Responda perguntas rapidas e avance no desafio.">
+                    <div class="game-cover">
+                        <span class="badge">Destaque</span>
+                        <span class="game-icon">QT</span>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-type">Raciocinio </span>
+                        <h3>Merry treacle</h3>
+                        <p>Responda perguntas rapidas e suba no ranking.</p>
+                        <a class="btn card-btn" href="#" data-game-link="quiz">Jogar agora</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-game="labirinto" data-category="acao" data-title="Cute beijinho" data-description="Entre no desafio e tente chegar ate o final.">
+                    <div class="game-cover">
+                        <span class="badge">Sala</span>
+                        <span class="game-icon">LP</span>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-type">Acao</span>
+                        <h3>Cute beijinho</h3>
+                        <p>Encontre a saida antes que o tempo acabe.</p>
+                        <a class="btn card-btn" href="#" data-game-link="labirinto">Jogar agora</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-game="eco" data-category="educativo" data-title="Bob Esponja" data-description="Jogue, aprenda e complete o desafio.">
+                    <div class="game-cover">
+                        <span class="badge">Sala</span>
+                        <span class="game-icon">ED</span>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-type">Educativo</span>
+                        <h3>Bob Esponja</h3>
+                        <p>Proteja a cidade usando estrategia e velocidade.</p>
+                        <a class="btn card-btn" href="#" data-game-link="eco">Jogar agora</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-game="memoria" data-category="raciocinio" data-title="Branca de Neve" data-description="Use atencao e memoria para vencer.">
+                    <div class="game-cover">
+                        <span class="badge">Sala</span>
+                        <span class="game-icon">MA</span>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-type">Raciocinio</span>
+                        <h3>Branca de Neve</h3>
+                        <p>Combine cartas e treine sua atencao.</p>
+                        <a class="btn card-btn" href="#" data-game-link="memoria">Jogar agora</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-game="space" data-category="educativo" data-title="Sapinho e Frutinhas" data-description="Resolva o desafio e avance no jogo.">
+                    <div class="game-cover">
+                        <span class="badge">Sala</span>
+                        <span class="game-icon">SM</span>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-type">Educativo</span>
+                        <h3>Sapinho e Frutinhas</h3>
+                        <p>Resolva contas para avancar pela galaxia.</p>
+                        <a class="btn card-btn" href="#" data-game-link="space">Jogar agora</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Game Zone da Sala - Site HTML, CSS e JavaScript</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Abrindo jogo...</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
